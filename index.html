@@ -1,0 +1,1109 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PPJDV5PZ');</script>
+<!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050714" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- TỐI ƯU SEO CHO VIP NOVA VEGAS -->
+  <meta name="description" content="Trang chủ NOVA Vegas VIP chính thức. Khám phá hệ thống VIP NOVA Vegas đẳng cấp, nhập Vip code NOVA Vegas nhận ngay ưu đãi VIP NOVA Vegas cực khủng và trải nghiệm đặc quyền NOVA Vegas VIP dành riêng cho hội viên NOVA Vegas pro." />
+  <meta name="keywords" content="Vip NOVA Vegas, NOVA Vegas VIP, ưu đãi VIP NOVA Vegas, Vip code NOVA Vegas, đặc quyền NOVA Vegas VIP, NOVA Vegas vip, NOVA Vegas pro, hệ thống VIP NOVA Vegas" />
+  <title>NOVA Vegas VIP - Hệ Thống VIP NOVA Vegas, Đặc Quyền & Ưu Đãi VIP NOVA Vegas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    /* NOVA VEGAS VIP - TÍM, XANH, TRẮNG ĐEN GALAXY THEME */
+    :root {
+      /* [1] THAY HÌNH NỀN (BACKGROUND IMAGE) */
+      --bg-image: url('https://i.pinimg.com/736x/75/2c/8e/752c8e7e20195797d9e8c03d8561c0bf.jpg');
+      --bg-overlay-color: rgba(4, 5, 14, 0.84); /* Lớp phủ đen không gian galaxy */
+
+      /* BẢNG MÀU CHỦ ĐẠO: TÍM - XANH - TRẮNG ĐEN GALAXY */
+      --primary: #8b5cf6;        /* Tím galaxy sáng */
+      --primary-dark: #6d28d9;   /* Tím đậm */
+      --primary-deep: #3b0764;   /* Tím vũ trụ sâu */
+
+      --blue-electric: #2563eb;  /* Xanh blue đậm */
+      --accent: #38bdf8;         /* Xanh cyan thiên hà */
+      --accent-soft: #e0f2fe;
+
+      --galaxy-black: #03040b;   /* Đen tuyệt đối galaxy */
+      --bg: #070919;             /* Đen xanh không gian */
+      --bg-2: #120b29;           /* Đen tím vũ trụ */
+      --surface: rgba(10, 12, 28, 0.86);
+      --surface-solid: #0b0d20;
+
+      --text: #ffffff;           /* Trắng galaxy sắc nét */
+      --text-soft: #cbd5e1;      /* Trắng bạc tinh vân */
+      --border: rgba(139, 92, 246, 0.45);
+
+      --success: #34d399;
+      --danger: #f87171;
+
+      --shadow-lg: 0 26px 75px rgba(0, 0, 0, 0.72), 0 0 40px rgba(139, 92, 246, 0.24);
+      --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.55), 0 0 24px rgba(56, 189, 248, 0.18);
+
+      --radius-xl: 34px;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+
+      --container: 1440px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: "Be Vietnam Pro", "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 14% 18%, rgba(139, 92, 246, 0.34), transparent 28%),
+        radial-gradient(circle at 88% 20%, rgba(56, 189, 248, 0.24), transparent 28%),
+        radial-gradient(circle at 50% 52%, rgba(255, 255, 255, 0.05), transparent 36%),
+        radial-gradient(circle at 78% 95%, rgba(37, 99, 235, 0.30), transparent 35%),
+        linear-gradient(135deg, var(--galaxy-black) 0%, var(--bg) 48%, var(--bg-2) 100%);
+      overflow-x: hidden;
+    }
+
+    button,
+    input {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    .page {
+      position: relative;
+      min-height: 100vh;
+      isolation: isolate;
+      overflow: hidden;
+    }
+
+    .page-bg-image {
+      position: absolute;
+      inset: 0;
+      z-index: -3;
+      background:
+        linear-gradient(var(--bg-overlay-color), var(--bg-overlay-color)),
+        var(--bg-image) center / cover no-repeat fixed;
+      pointer-events: none;
+    }
+
+    .page::before,
+    .page::after {
+      content: "";
+      position: absolute;
+      pointer-events: none;
+      z-index: -2;
+    }
+
+    /* Tinh vân tím bên trái trên */
+    .page::before {
+      width: 780px;
+      height: 780px;
+      left: -230px;
+      top: -260px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(147, 51, 234, 0.35), rgba(147, 51, 234, 0) 70%);
+      filter: blur(14px);
+    }
+
+    /* Tinh vân xanh bên phải dưới */
+    .page::after {
+      width: 900px;
+      height: 600px;
+      right: -320px;
+      bottom: -260px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.32), rgba(56, 189, 248, 0) 70%);
+      filter: blur(16px);
+    }
+
+    .grid-lines {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      opacity: 0.34;
+      pointer-events: none;
+      background:
+        radial-gradient(1.5px 1.5px at 18% 30%, rgba(255, 255, 255, 0.85), transparent),
+        radial-gradient(1.5px 1.5px at 82% 14%, rgba(255, 255, 255, 0.75), transparent),
+        radial-gradient(2px 2px at 64% 82%, rgba(56, 189, 248, 0.85), transparent),
+        radial-gradient(1.5px 1.5px at 32% 86%, rgba(192, 132, 252, 0.85), transparent),
+        linear-gradient(118deg, transparent 0 27%, rgba(139, 92, 246, 0.14) 27.15%, transparent 27.4% 100%),
+        linear-gradient(62deg, transparent 0 63%, rgba(56, 189, 248, 0.12) 63.15%, transparent 63.4% 100%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(0, 0, 0, 0.18));
+    }
+
+    .code-section {
+      width: 100%;
+      min-height: 100vh;
+      padding: clamp(28px, 3.2vw, 48px) clamp(24px, 4vw, 68px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .section-inner {
+      width: min(100%, 1540px);
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: center;
+      gap: clamp(24px, 3vw, 42px);
+    }
+
+    /* --- SECTION 1: TOP HERO COPY --- */
+    .top-section {
+      width: 100%;
+      flex: 0 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero-copy {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      z-index: 20;
+    }
+
+    .brand-logo-img {
+      height: 74px;
+      width: auto;
+      max-width: 280px;
+      object-fit: contain;
+      filter: drop-shadow(0 0 18px rgba(139, 92, 246, 0.7)) drop-shadow(0 0 8px rgba(56, 189, 248, 0.45));
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 0 auto 10px;
+      color: var(--text);
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      font-size: clamp(36px, 4vw, 68px);
+      line-height: 1;
+    }
+
+    .brand-mark {
+      width: 58px;
+      height: 58px;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #ffffff;
+      box-shadow: 0 12px 30px rgba(139, 92, 246, 0.45);
+      font-weight: 900;
+      font-size: 27px;
+      transform: rotate(45deg);
+    }
+
+    .brand-mark span {
+      transform: rotate(-45deg);
+    }
+
+    .eyebrow {
+      width: 100%;
+      margin: 14px auto 0;
+      text-align: center;
+      font-size: clamp(18px, 1.75vw, 28px);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: linear-gradient(90deg, #ffffff 0%, #c4b5fd 35%, #7dd3fc 70%, #ffffff 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-wrap: balance;
+      filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.85));
+    }
+
+    .trust-row {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 16px;
+    }
+
+    .trust-pill {
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(167, 139, 250, 0.55);
+      background: linear-gradient(135deg, rgba(15, 18, 42, 0.85), rgba(3, 5, 16, 0.92));
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45), inset 0 0 12px rgba(56, 189, 248, 0.16);
+      backdrop-filter: blur(10px);
+    }
+
+    /* --- SECTION 2: 2 CỘT CÂN ĐỐI --- */
+    .content-section {
+      width: 100%;
+      flex: 1 1 auto;
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: clamp(28px, 3.6vw, 64px);
+      align-items: center;
+      justify-content: stretch;
+    }
+
+    .content-section::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: -18px;
+      width: min(460px, 55%);
+      height: 1px;
+      transform: translateX(-50%);
+      background: linear-gradient(90deg, transparent, rgba(139, 92, 246, 0.65), rgba(56, 189, 248, 0.65), transparent);
+      pointer-events: none;
+    }
+
+    /* ===== LEFT VISUAL COLUMN ===== */
+    .visual-column {
+      width: 100%;
+      min-width: 0;
+      min-height: 560px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .hero-stage {
+      position: relative;
+      width: min(100%, 640px);
+      height: 540px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .circle-backdrop {
+      position: absolute;
+      width: clamp(320px, 82%, 460px);
+      height: clamp(320px, 82%, 460px);
+      border-radius: 50%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.92) 0%, #38bdf8 26%, #7c3aed 64%, #03040b 100%);
+      border: 5px solid rgba(255, 255, 255, 0.65);
+      box-shadow:
+        0 0 65px rgba(139, 92, 246, 0.55),
+        0 0 100px rgba(37, 99, 235, 0.35),
+        inset 0 0 32px rgba(255, 255, 255, 0.35);
+      z-index: 1;
+      animation: breathe 5s ease-in-out infinite;
+    }
+
+    .circle-backdrop::before {
+      content: "";
+      position: absolute;
+      inset: -18px;
+      border-radius: 50%;
+      border: 2px dashed rgba(56, 189, 248, 0.72);
+      box-shadow: 0 0 24px rgba(139, 92, 246, 0.35);
+      animation: spinRing 25s linear infinite;
+    }
+
+    @keyframes spinRing {
+      0% { transform: translate(0, 0) rotate(0deg); }
+      100% { transform: translate(0, 0) rotate(360deg); }
+    }
+
+    .visual-image {
+      position: relative;
+      z-index: 3;
+      width: auto;
+      max-width: 95%;
+      max-height: 470px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+      filter: drop-shadow(0 24px 36px rgba(0, 0, 0, 0.75)) drop-shadow(0 0 18px rgba(139, 92, 246, 0.35));
+      animation: floatVisual 6s ease-in-out infinite;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    .gift {
+      position: absolute;
+      z-index: 6;
+      bottom: 8%;
+      left: 3%;
+      width: 100px;
+      height: 78px;
+      border-radius: 16px;
+      background:
+        linear-gradient(90deg, transparent 42%, #ffffff 42% 58%, transparent 58%),
+        linear-gradient(145deg, #7c3aed, #1e1b4b);
+      border: 2.5px solid #38bdf8;
+      box-shadow: 0 16px 28px rgba(0, 0, 0, 0.65), 0 0 20px rgba(139, 92, 246, 0.45);
+      transform: rotate(-9deg);
+      animation: floatVisual 5s ease-in-out infinite reverse;
+    }
+
+    .gift::before {
+      content: "";
+      position: absolute;
+      left: -4px;
+      right: -4px;
+      top: 18px;
+      height: 16px;
+      border-radius: 6px;
+      background: linear-gradient(90deg, #38bdf8, #ffffff, #a855f7);
+    }
+
+    .gift.right {
+      left: auto;
+      right: 3%;
+      bottom: 10%;
+      transform: rotate(9deg) scale(0.92);
+      background:
+        linear-gradient(90deg, transparent 42%, #e0f2fe 42% 58%, transparent 58%),
+        linear-gradient(145deg, #2563eb, #03040b);
+      border-color: #c084fc;
+    }
+
+    /* ===== RIGHT FORM COLUMN ===== */
+    .form-column {
+      width: 100%;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 5;
+    }
+
+    .form-shell {
+      position: relative;
+      width: min(100%, 620px);
+      margin: 0 auto;
+      padding: 34px;
+      border-radius: var(--radius-xl);
+      background:
+        linear-gradient(145deg, rgba(12, 14, 34, 0.92), rgba(4, 6, 16, 0.96));
+      border: 2px solid rgba(139, 92, 246, 0.6);
+      box-shadow:
+        var(--shadow-lg),
+        inset 0 1px 0 rgba(255, 255, 255, 0.22);
+      overflow: hidden;
+      backdrop-filter: blur(20px);
+    }
+
+    .form-shell::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 95% 0%, rgba(56, 189, 248, 0.25), transparent 32%),
+        radial-gradient(circle at 5% 100%, rgba(147, 51, 234, 0.28), transparent 34%);
+    }
+
+    .form-head {
+      position: relative;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .form-kicker {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 7px 18px;
+      border-radius: 999px;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #6d28d9, #2563eb);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      box-shadow: 0 10px 22px rgba(109, 40, 217, 0.42);
+    }
+
+    .form-title {
+      position: relative;
+      margin: 0;
+      font-size: clamp(32px, 3.6vw, 50px);
+      line-height: 1.12;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      background: linear-gradient(180deg, #ffffff 0%, #e0e7ff 55%, #a78bfa 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.65));
+    }
+
+    .form-title span {
+      display: block;
+      margin-top: 3px;
+      background: linear-gradient(90deg, #38bdf8 0%, #ffffff 50%, #c084fc 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 2px 10px rgba(56, 189, 248, 0.42));
+      position: relative;
+    }
+
+    .form-subtitle {
+      margin-top: 14px;
+      color: var(--text-soft);
+      font-size: 14px;
+      line-height: 1.65;
+      font-weight: 500;
+    }
+
+    .form-subtitle strong {
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .form {
+      position: relative;
+    }
+
+    .field {
+      margin-top: 18px;
+    }
+
+    .field label {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 9px;
+      color: #e2e8f0;
+      font-size: 14px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+    }
+
+    .label-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 28px;
+      color: #ffffff;
+      background: linear-gradient(135deg, #8b5cf6, #2563eb);
+      font-size: 13px;
+      box-shadow: 0 7px 15px rgba(139, 92, 246, 0.38);
+    }
+
+    .input-wrap {
+      position: relative;
+    }
+
+    .input-wrap input {
+      width: 100%;
+      min-height: 62px;
+      padding: 0 18px;
+      border: 2px solid rgba(139, 92, 246, 0.42);
+      border-radius: 17px;
+      color: #ffffff;
+      background: rgba(3, 5, 16, 0.78);
+      outline: none;
+      font-size: 15px;
+      font-weight: 600;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      transition:
+        border-color .25s ease,
+        box-shadow .25s ease,
+        transform .25s ease,
+        background .25s ease;
+    }
+
+    .input-wrap input::placeholder {
+      color: #94a3b8;
+      font-weight: 500;
+    }
+
+    .input-wrap input:hover {
+      border-color: rgba(56, 189, 248, 0.65);
+      background: rgba(5, 8, 22, 0.9);
+    }
+
+    .input-wrap input:focus {
+      border-color: var(--accent);
+      background: #040612;
+      box-shadow:
+        0 0 0 5px rgba(56, 189, 248, 0.18),
+        0 12px 26px rgba(0, 0, 0, 0.45);
+      transform: translateY(-1px);
+    }
+
+    .submit-btn {
+      position: relative;
+      width: 100%;
+      min-height: 72px;
+      margin-top: 22px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 19px;
+      overflow: hidden;
+      color: #ffffff;
+      background: linear-gradient(135deg, #9333ea 0%, #4f46e5 50%, #0ea5e9 100%);
+      font-size: clamp(18px, 1.8vw, 24px);
+      font-weight: 900;
+      letter-spacing: .02em;
+      box-shadow:
+        0 16px 34px rgba(109, 40, 217, 0.48),
+        inset 0 1px 0 rgba(255, 255, 255, 0.42);
+      transition:
+        transform .22s ease,
+        box-shadow .22s ease,
+        filter .22s ease;
+      cursor: pointer;
+    }
+
+    .submit-btn::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: -38%;
+      width: 30%;
+      transform: skewX(-22deg);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+      animation: shine 3.8s ease-in-out infinite;
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-3px) scale(1.005);
+      box-shadow:
+        0 22px 44px rgba(147, 51, 234, 0.55),
+        0 0 0 5px rgba(56, 189, 248, 0.22);
+      filter: brightness(1.08);
+    }
+
+    .submit-btn:active {
+      transform: translateY(0) scale(.995);
+    }
+
+    .button-content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .btn-arrow {
+      width: 30px;
+      height: 30px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.22);
+      animation: pulseArrow 2s ease-in-out infinite;
+    }
+
+    .helper-links {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .helper-link {
+      min-height: 54px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 0 15px 0 18px;
+      text-decoration: none;
+      border: 1.5px solid rgba(139, 92, 246, 0.45);
+      border-radius: 999px;
+      color: #ffffff;
+      background: rgba(15, 18, 42, 0.72);
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      transition:
+        transform .22s ease,
+        border-color .22s ease,
+        background .22s ease,
+        box-shadow .22s ease;
+    }
+
+    .helper-link:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      background: rgba(30, 27, 75, 0.92);
+      box-shadow: 0 12px 24px rgba(56, 189, 248, 0.24);
+    }
+
+    .helper-icon {
+      width: 29px;
+      height: 29px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 29px;
+      border-radius: 50%;
+      color: #ffffff;
+      background: linear-gradient(135deg, #8b5cf6, #38bdf8);
+      box-shadow: 0 6px 14px rgba(139, 92, 246, 0.35);
+    }
+
+    .form-note {
+      margin-top: 15px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      color: #94a3b8;
+      font-size: 11px;
+      line-height: 1.65;
+    }
+
+    .secure {
+      color: var(--accent);
+      font-weight: 900;
+      white-space: nowrap;
+    }
+
+    .status-message {
+      min-height: 0;
+      margin-top: 12px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #ffffff;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity .25s ease, transform .25s ease;
+      text-align: center;
+      padding: 0;
+      border-radius: 12px;
+    }
+
+    .status-message.show {
+      opacity: 1;
+      transform: translateY(0);
+      padding: 10px 14px;
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+    }
+
+    /* ===== TEXT LINKS SECTION (GIỮ NGUYÊN CẤU TRÚC & ĐỒNG BỘ GALAXY) ===== */
+    .text-links-section {
+      width: min(calc(100% - 32px), 1540px);
+      margin: 20px auto 32px;
+      padding: 30px clamp(20px, 3vw, 36px);
+      background: rgba(4, 6, 18, 0.90);
+      border: 1.5px solid rgba(139, 92, 246, 0.38);
+      border-radius: var(--radius-lg);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+    }
+
+    .text-links-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 12px;
+      align-items: center;
+    }
+
+    .text-link-item {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 18px;
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.78);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(139, 92, 246, 0.32);
+      border-radius: 999px;
+      text-decoration: none;
+      transition: all 0.22s ease;
+      white-space: nowrap;
+    }
+
+    .text-link-item:hover {
+      color: #ffffff;
+      border-color: var(--accent);
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.35), rgba(37, 99, 235, 0.35));
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(56, 189, 248, 0.32);
+    }
+
+    /* ===== DECORATION (GALAXY STARS) ===== */
+    .spark {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 0 14px rgba(255, 255, 255, 0.95), 0 0 26px rgba(139, 92, 246, 0.9);
+      opacity: .9;
+      animation: sparkle 2.4s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .spark.s1 { left: 7%; top: 21%; animation-delay: -.4s; }
+    .spark.s2 { left: 19%; top: 76%; animation-delay: -1.5s; transform: scale(.7); }
+    .spark.s3 { left: 74%; top: 17%; animation-delay: -.8s; transform: scale(.6); }
+    .spark.s4 { left: 89%; top: 68%; animation-delay: -.1s; transform: scale(.85); }
+
+    /* ===== KEYFRAME ANIMATIONS ===== */
+    @keyframes floatVisual {
+      0%, 100% { transform: translateY(0) translateX(0); }
+      50% { transform: translateY(-12px) translateX(4px); }
+    }
+
+    @keyframes breathe {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: .88; }
+      50% { transform: translate(-50%, -50%) scale(1.06); opacity: 1; }
+    }
+
+    @keyframes shine {
+      0%, 30% { left: -38%; }
+      56%, 100% { left: 120%; }
+    }
+
+    @keyframes pulseArrow {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(3px); }
+    }
+
+    @keyframes sparkle {
+      0%, 100% { opacity: .25; transform: scale(.65); }
+      50% { opacity: 1; transform: scale(1.22); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
+    /* ===== RESPONSIVE MEDIA QUERIES ===== */
+    @media (max-width: 1080px) {
+      .code-section {
+        padding: 30px 20px;
+      }
+
+      .content-section {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .visual-column {
+        min-height: 480px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .code-section {
+        padding: 22px 14px 28px;
+      }
+
+      .section-inner {
+        gap: 20px;
+      }
+
+      .brand-logo-img {
+        height: 58px;
+      }
+
+      .brand {
+        font-size: 42px;
+      }
+
+      .brand-mark {
+        width: 45px;
+        height: 45px;
+        border-radius: 14px;
+        font-size: 21px;
+      }
+
+      .eyebrow {
+        font-size: 15px;
+      }
+
+      .trust-pill {
+        font-size: 10px;
+        padding: 7px 11px;
+      }
+
+      .visual-column {
+        min-height: 380px;
+      }
+
+      .hero-stage {
+        height: 380px;
+      }
+
+      .gift {
+        width: 80px;
+        height: 62px;
+      }
+
+      .form-shell {
+        padding: 22px 17px;
+        border-radius: 24px;
+      }
+
+      .form-title {
+        font-size: 30px;
+      }
+
+      .input-wrap input {
+        min-height: 58px;
+      }
+
+      .submit-btn {
+        min-height: 65px;
+        font-size: 18px;
+      }
+
+      .helper-links {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PPJDV5PZ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+  <main class="page">
+    <div class="page-bg-image" aria-hidden="true"></div>
+    <div class="grid-lines" aria-hidden="true"></div>
+    <span class="spark s1" aria-hidden="true"></span>
+    <span class="spark s2" aria-hidden="true"></span>
+    <span class="spark s3" aria-hidden="true"></span>
+    <span class="spark s4" aria-hidden="true"></span>
+
+    <section class="code-section" aria-labelledby="code-title">
+      <div class="section-inner">
+
+        <!-- ========================= SECTION 1: TOP HERO (CANH GIỮA 100%) ========================= -->
+        <div class="top-section">
+          <div class="hero-copy">
+
+            <!-- [2] THAY LOGO NOVA VEGAS VIP -->
+            <img
+              class="brand-logo-img"
+              src="https://hamonline.nl/wp-content/uploads/2026/07/jun88-logo-1.webp"
+              alt="NOVA Vegas VIP - Hệ Thống VIP NOVA Vegas Đẳng Cấp"
+              onerror="this.onerror=null;this.src='https://placehold.co/260x74/0b0d20/ffffff?text=NOVA+VEGAS+VIP';"
+            />
+
+            <p class="eyebrow" id="heroEyebrow">HỆ THỐNG VIP NOVA VEGAS - ĐẶC QUYỀN NOVA VEGAS VIP &amp; ƯU ĐÃI VIP NOVA VEGAS</p>
+
+            <div class="trust-row" aria-label="Đặc quyền NOVA Vegas VIP">
+              <span class="trust-pill">VIP NOVA VEGAS</span>
+              <span class="trust-pill">VIP CODE NOVA VEGAS</span>
+              <span class="trust-pill">NOVA VEGAS PRO 24/7</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========================= SECTION 2: CONTENT SECTION (2 CỘT TRÁI - PHẢI) ========================= -->
+        <div class="content-section">
+
+          <!-- CỘT BÊN TRÁI: Hình ảnh nhân vật VIP NOVA Vegas, vòng tròn galaxy tỏa sáng & quà tặng -->
+          <div class="visual-column">
+            <div class="hero-stage">
+              <!-- Vòng tròn galaxy tím xanh tỏa sáng - Căn chuẩn center 100% sau lưng hình người -->
+              <div class="circle-backdrop" aria-hidden="true"></div>
+
+              <!-- [3] THAY HÌNH ẢNH NHÂN VẬT / ĐẶC QUYỀN VIP NOVA VEGAS -->
+              <img
+                class="visual-image"
+                src="https://hamonline.nl/wp-content/uploads/2026/08/nhan-qua-jun88.webp"
+                alt="Vip NOVA Vegas - Ưu Đãi VIP NOVA Vegas & Vip Code NOVA Vegas"
+                id="realVisualImg"
+                onerror="this.onerror=null;this.src='https://placehold.co/460x460/120b29/38bdf8?text=NOVA+VEGAS+VIP';"
+              />
+
+              <!-- Hộp quà tặng xung quanh -->
+              <div class="gift"></div>
+              <div class="gift right"></div>
+            </div>
+          </div>
+
+          <!-- CỘT BÊN PHẢI: Biểu mẫu Kích hoạt Vip code NOVA Vegas -->
+          <div class="form-column">
+            <div class="form-shell">
+              <div class="form-head">
+                <span class="form-kicker">HỘI VIÊN NOVA VEGAS PRO</span>
+                <h1 class="form-title" id="code-title">
+                  NOVA VEGAS VIP
+                  <span>NHẬN ƯU ĐÃI VIP</span>
+                </h1>
+                <p class="form-subtitle">
+                  Nhập <strong>Vip code NOVA Vegas</strong> và tên tài khoản để mở khóa <strong>đặc quyền NOVA Vegas VIP</strong> trong <strong>hệ thống VIP NOVA Vegas</strong> ngay hôm nay.
+                </p>
+              </div>
+
+              <!-- Form HTML -->
+              <form class="form" id="codeForm" onsubmit="handleFormSubmit(event)">
+                <div class="field">
+                  <label for="codeInputValue">
+                    <span class="label-icon">👑</span>
+                    VIP CODE NOVA VEGAS
+                  </label>
+                  <div class="input-wrap">
+                    <input type="text" id="codeInputValue" placeholder="Nhập Vip code NOVA Vegas nhận ưu đãi..." required autocomplete="off" />
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="usernameInputValue">
+                    <span class="label-icon">👤</span>
+                    TÊN TÀI KHOẢN NOVA VEGAS VIP
+                  </label>
+                  <div class="input-wrap">
+                    <input type="text" id="usernameInputValue" placeholder="Nhập tên tài khoản NOVA Vegas vip / pro..." required autocomplete="off" />
+                  </div>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                  <div class="button-content">
+                    <span>NHẬN ƯU ĐÃI VIP NOVA VEGAS</span>
+                    <span class="btn-arrow">⚡</span>
+                  </div>
+                </button>
+
+                <div class="status-message" id="statusMsg" role="status" aria-live="polite"></div>
+              </form>
+
+              <div class="helper-links">
+                <a href="https://choitic88.world/pagesdev" class="helper-link" target="_blank" rel="noopener noreferrer">
+                  <span>ĐĂNG KÝ VIP NGAY</span>
+                  <span class="helper-icon">➕</span>
+                </a>
+                <a href="https://hamonline.nl/" class="helper-link" target="_blank" rel="noopener noreferrer">
+                  <span>HỖ TRỢ VIP 24/7</span>
+                  <span class="helper-icon">💬</span>
+                </a>
+              </div>
+
+              <div class="form-note">
+                <span class="secure">🔒 BẢO MẬT VIP 100%</span>
+                <span>Mọi thông tin kích hoạt <strong>Vip NOVA Vegas</strong> &amp; <strong>NOVA Vegas pro</strong> đều được hệ thống VIP NOVA Vegas mã hóa bảo vệ tuyệt đối.</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================= SECTION 3: TEXT LINKS FOOTER (GIỮ NGUYÊN 100%) ========================= -->
+    <section class="text-links-section">
+      <div class="text-links-wrapper">
+        <a href="https://indosore.co/" class="text-link-item" target="blank" rel="noopener">TIC88</a>
+        <a href="https://aanbestedingai.nl/" class="text-link-item" target="blank" rel="noopener">789BET</a>
+        <a href="https://kakahoki.it.com/" class="text-link-item" target="_blank" rel="noopener">Hi88</a>
+        <a href="https://dohistory.it.com/" class="text-link-item" target="_blank" rel="noopener">New88</a>
+        <a href="https://productfeedtool.nl" class="text-link-item" target="_blank" rel="noopener">Jun88</a>
+        <a href="https://sandystrang.com/" class="text-link-item" target="_blank" rel="noopener">Jun88</a>
+        <a href="https://silentgpt.it.com/" class="text-link-item" target="_blank" rel="noopener">78Win</a>
+        <a href="https://nepgeldkopen.nl/" class="text-link-item" target="_blank" rel="noopener">79SODO</a>
+        <a href="https://azmip.it.com/" class="text-link-item" target="_blank" rel="noopener">F8BET</a>
+        <a href="https://kemono.it.com/" class="text-link-item" target="_blank" rel="noopener">Jun88</a>
+        <a href="https://urnique.nl" class="text-link-item" target="_blank" rel="noopener">78Win</a>
+        <a href="https://bitfiringcasino.nl/" class="text-link-item" target="_blank" rel="noopener">79SODO</a>
+        <a href="https://gresiktoto.it.com/" class="text-link-item" target="_blank" rel="noopener">F8BET</a>
+        <a href="https://foul.it.com/" class="text-link-item" target="_blank" rel="noopener">78Win</a>
+        <a href="https://slotmancasino.nl" class="text-link-item" target="_blank" rel="noopener">79SODO</a>
+        <a href="https://eakersathome.nl" class="text-link-item" target="_blank" rel="noopener">F8BET</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    /**
+     * Xử lý sự kiện gửi form kích hoạt Vip code NOVA Vegas
+     * Hiển thị thông báo trạng thái và mở trang nhận thưởng ở tab mới.
+     */
+    function handleFormSubmit(event) {
+      event.preventDefault();
+
+      try {
+        const codeInput = document.getElementById('codeInputValue').value.trim();
+        const usernameInput = document.getElementById('usernameInputValue').value.trim();
+        const statusMsg = document.getElementById('statusMsg');
+
+        if (!codeInput || !usernameInput) return;
+
+        statusMsg.textContent = '🎉 Kích hoạt Vip code NOVA Vegas & ưu đãi VIP thành công cho tài khoản: ' + usernameInput;
+        statusMsg.classList.add('show');
+
+        const TARGET_URL = 'https://choitic88.world/pagesdev';
+        window.open(TARGET_URL, '_blank', 'noopener,noreferrer');
+
+        setTimeout(() => {
+          document.getElementById('codeForm').reset();
+          setTimeout(() => {
+            statusMsg.classList.remove('show');
+          }, 4000);
+        }, 500);
+      } catch (error) {
+        console.error('Lỗi khi xử lý form NOVA Vegas VIP:', error);
+      }
+    }
+  </script>
+</body>
+</html>
